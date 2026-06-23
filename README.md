@@ -9,6 +9,9 @@ No blocks. No CAPTCHAs. Structured data out of the box.
 
 [![MCP Server](https://img.shields.io/badge/MCP_Server-140%2B_Tools-blue?style=for-the-badge)](https://github.com/dataify-server/mcp)
 [![CLI](https://img.shields.io/badge/CLI-Terminal_Access-green?style=for-the-badge)](https://github.com/dataify-server/cli)
+[![Go SDK](https://img.shields.io/badge/Go_SDK-Type_Safe-00ADD8?style=for-the-badge)](https://github.com/dataify-server/dataify-sdk-go)
+[![TypeScript SDK](https://img.shields.io/badge/TS_SDK-Fully_Typed-3178C6?style=for-the-badge)](https://github.com/dataify-server/dataify-sdk-ts)
+[![Python SDK](https://img.shields.io/badge/Python_SDK-Async_First-3776AB?style=for-the-badge)](https://github.com/dataify-server/dataify-sdk-python)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 [Get Started](#-quick-start) · [Documentation](https://docs.dataify.com) · [MCP Server](https://github.com/dataify-server/mcp)
@@ -59,6 +62,31 @@ Pre-built data extraction skills for common scenarios — product monitoring, le
 
 ### [dataify-plugin](https://github.com/dataify-server/plugin)
 Plugin integrations for popular platforms and automation frameworks.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### [dataify-sdk-go](https://github.com/dataify-server/dataify-sdk-go)
+Official Go SDK with full type safety and idiomatic Go client. 71 API runtime tools for SERP, Web Unlocker, and Scraper Builder.
+
+</td>
+<td width="50%">
+
+### [dataify-sdk-ts](https://github.com/dataify-server/dataify-sdk-ts)
+Official TypeScript SDK — fully typed client library for all Dataify open APIs. Supports scraper tools, SERP, and Web Unlocker.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### [dataify-sdk-python](https://github.com/dataify-server/dataify-sdk-python)
+Python SDK with async-first design, full type annotations, and dual transport (Streamable HTTP + SSE). Supports 35+ platform scrapers.
+
+</td>
+<td width="50%">
 
 </td>
 </tr>
@@ -123,6 +151,36 @@ npx @dataify/cli search "latest AI news" --format markdown
 npx @dataify/cli scrape https://example.com --output result.md
 ```
 
+### Option 4: SDKs
+
+**Go:**
+```bash
+go get github.com/dataify-server/dataify-sdk-go
+```
+```go
+client := dataify.NewClient("YOUR_DATAIFY_API_TOKEN")
+resp, err := client.Google.Search(ctx, dataify.GoogleSearchRequest{Q: "coffee", JSON: "1"})
+```
+
+**TypeScript:**
+```bash
+npm install dataify-sdk
+```
+```typescript
+const client = new DataifyClient({ apiKey: "YOUR_DATAIFY_API_TOKEN" });
+const result = await client.tools.googleSearch({ q: "coffee" });
+```
+
+**Python:**
+```bash
+pip install dataify-mcp
+```
+```python
+from dataify import DataifyClient
+client = DataifyClient(api_key="YOUR_DATAIFY_API_TOKEN")
+result = await client.google.search(q="coffee")
+```
+
 ---
 
 ## Tool Groups
@@ -170,6 +228,9 @@ Works with any MCP-compatible AI tool:
 ## Documentation
 
 - [MCP Server README](https://github.com/dataify-server/mcp#readme)
+- [Go SDK](https://github.com/dataify-server/dataify-sdk-go#readme)
+- [TypeScript SDK](https://github.com/dataify-server/dataify-sdk-ts#readme)
+- [Python SDK](https://github.com/dataify-server/dataify-sdk-python#readme)
 - [中文文档](https://github.com/dataify-server/mcp/blob/main/README.zh-CN.md)
 - [API Documentation](https://docs.dataify.com)
 
