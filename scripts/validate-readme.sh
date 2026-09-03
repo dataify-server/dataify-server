@@ -45,6 +45,11 @@ require_text 'dataify-mcp-cli'
 require_text 'pip install dataify-sdk'
 require_text 'npm install dataify-sdk'
 require_text 'dataify-sdk-java'
+require_text 'dataify-quickstart-templates'
+require_text 'DATAIFY_API_TOKEN'
+require_text 'query_scraper_task_status'
+require_text 'getTaskStatus'
+require_text 'TaskStatus'
 
 forbid_text 'https://docs.dataify.com'
 forbid_text '@dataify/cli'
@@ -52,6 +57,7 @@ forbid_text 'pip install dataify-mcp'
 forbid_text 'from dataify import DataifyClient'
 forbid_text 'async-first'
 forbid_text '140+ tools'
+forbid_text 'DATAIFY_MCP_TOKEN'
 
 curl --fail --silent --show-error --location --output /dev/null \
   "https://doc.dataify.com"

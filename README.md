@@ -10,8 +10,9 @@ Give AI agents access to supported public web data through hosted MCP, a local M
 [![Java SDK](https://img.shields.io/badge/SDK-Java-ED8B00?style=for-the-badge)](https://github.com/dataify-server/dataify-sdk-java)
 [![TypeScript SDK](https://img.shields.io/badge/SDK-TypeScript-3178C6?style=for-the-badge)](https://github.com/dataify-server/dataify-sdk-ts)
 [![Python SDK](https://img.shields.io/badge/SDK-Python-3776AB?style=for-the-badge)](https://github.com/dataify-server/dataify-sdk-python)
+[![Quickstart](https://img.shields.io/badge/Quickstart-Templates-7B61FF?style=for-the-badge)](https://github.com/dataify-server/dataify-quickstart-templates)
 
-[Get Started](#quick-start) · [Documentation](https://doc.dataify.com) · [MCP Server](https://github.com/dataify-server/mcp) · [Skills](https://github.com/dataify-server/skills)
+[Get Started](#quick-start) · [Quickstart Templates](https://github.com/dataify-server/dataify-quickstart-templates) · [Documentation](https://doc.dataify.com) · [MCP Server](https://github.com/dataify-server/mcp) · [Skills](https://github.com/dataify-server/skills)
 
 </div>
 
@@ -24,7 +25,9 @@ Give AI agents access to supported public web data through hosted MCP, a local M
 - **Scraper Builder APIs** for supported e-commerce, social media, travel, jobs, business, developer, and real-estate data sources.
 - **Hosted MCP** over Streamable HTTP or SSE, including account, balance, task, and product-related tools where permitted.
 - **Local MCP** over stdio through the `@dataify/dataify-mcp` npm package.
-- **CLI, agent skills, plugin, and SDKs** for different integration workflows.
+- **SDK task workflows** for submitting scraper jobs, checking task status, and downloading JSON, CSV, or XLSX results where supported.
+- **Datasets and network services** for AI training, evaluation, market research, and high-volume public-web data workflows.
+- **CLI, agent skills, plugin, quickstart templates, and SDKs** for different integration workflows.
 
 Availability, parameters, permissions, and credit usage vary by tool and account. Use the product documentation or the relevant repository README as the source of truth.
 
@@ -36,12 +39,13 @@ Availability, parameters, permissions, and credit usage vary by tool and account
 |---|---|
 | [mcp](https://github.com/dataify-server/mcp) | Hosted MCP connection guidance and a local npm stdio MCP package for Dataify tools. |
 | [cli](https://github.com/dataify-server/cli) | Cross-platform CLI for listing, inspecting, and calling tools exposed by the hosted Dataify MCP service. |
-| [skills](https://github.com/dataify-server/skills) | Reusable skills and scripts for routing, searching, scraping, and managing asynchronous Dataify tasks. |
+| [skills](https://github.com/dataify-server/skills) | Reusable skills and scripts for routing, searching, scraping, asynchronous tasks, and business intelligence workflows. |
+| [dataify-quickstart-templates](https://github.com/dataify-server/dataify-quickstart-templates) | Unified navigation for Dataify products, documentation, SDKs, CLI, MCP, datasets, network services, and solutions. |
 | [plugin](https://github.com/dataify-server/plugin) | OpenClaw/ClawHub bundle plugin that registers the remote Dataify MCP server and usage guidance. |
-| [dataify-sdk-go](https://github.com/dataify-server/dataify-sdk-go) | Go SDK for API-key-based SERP, Web Unlocker, and Scraper Builder APIs. |
+| [dataify-sdk-go](https://github.com/dataify-server/dataify-sdk-go) | Go SDK for API-key-based SERP, Web Unlocker, Scraper Builder, task-status, and result-download APIs. |
 | [dataify-sdk-java](https://github.com/dataify-server/dataify-sdk-java) | Java 8-compatible SDK for API-key-based SERP, Web Unlocker, and Scraper Builder APIs. |
-| [dataify-sdk-ts](https://github.com/dataify-server/dataify-sdk-ts) | Typed TypeScript SDK for Dataify public APIs. |
-| [dataify-sdk-python](https://github.com/dataify-server/dataify-sdk-python) | Synchronous, standard-library Python SDK that calls Dataify REST APIs directly. |
+| [dataify-sdk-ts](https://github.com/dataify-server/dataify-sdk-ts) | Typed TypeScript SDK for Dataify public APIs, including task status and result downloads. |
+| [dataify-sdk-python](https://github.com/dataify-server/dataify-sdk-python) | Synchronous, standard-library Python SDK for direct REST calls, task status, and result downloads. |
 | [dataify-server](https://github.com/dataify-server/dataify-server) | This public repository overview. |
 
 ---
@@ -105,7 +109,7 @@ npx dataify-mcp-cli google_search --q "latest AI news" --json 1 --token YOUR_DAT
 npx dataify-mcp-cli request_web_unlocker --url https://example.com --type html --token YOUR_DATAIFY_TOKEN
 ```
 
-You can also save the token with `dataify config set`, or provide it through `DATAIFY_MCP_TOKEN`. See the [CLI README](https://github.com/dataify-server/cli#readme) for configuration and generic `call` syntax.
+You can also save the token with `dataify config set`, or provide it through `DATAIFY_API_TOKEN`. See the [CLI README](https://github.com/dataify-server/cli#readme) for configuration, interactive mode, and generic `call` syntax. The CLI requires Node.js 18.17 or newer.
 
 ### Go SDK
 
@@ -114,12 +118,15 @@ go get github.com/dataify-server/dataify-sdk-go
 ```
 
 ```go
-client := dataify.NewClient("YOUR_DATAIFY_API_TOKEN")
+token := dataify.TokenFromEnv()
+client := dataify.NewClient(token)
 resp, err := client.Google.Search(ctx, dataify.GoogleSearchRequest{
     Q:    "coffee",
     JSON: "1",
 })
 ```
+
+The Go SDK also provides `client.Scraper.TaskStatus`, `DownloadTaskResult`, and `DownloadTaskFile`. New integrations should set `DATAIFY_API_TOKEN`; `DATAIFY_TOKEN` and `DATAIFY_API_KEY` remain compatibility aliases.
 
 ### Java SDK
 
@@ -151,11 +158,13 @@ npm install dataify-sdk
 import { DataifyClient } from "dataify-sdk";
 
 const client = new DataifyClient({
-  apiKey: "YOUR_DATAIFY_API_TOKEN",
+  apiKey: process.env.DATAIFY_API_TOKEN,
 });
 
 const result = await client.tools.google({ q: "coffee" });
 ```
+
+Task workflows use `client.scraper.getTaskStatus`, `downloadTaskResult`, and `downloadTaskFile`. File downloads support JSON, CSV, and XLSX.
 
 ### Python SDK
 
@@ -173,7 +182,22 @@ client = DataifyClient(token="YOUR_DATAIFY_API_TOKEN")
 result = google_search(q="coffee", client=client)
 ```
 
-Python 3.10 or newer is required.
+Python 3.10 or newer is required. The client also provides `query_scraper_task_status` and `download_scraper_task_result`; downloads support JSON, CSV, and XLSX. `DATAIFY_API_TOKEN` is the preferred environment variable, with `DATAIFY_TOKEN` retained for compatibility.
+
+---
+
+## Product Navigation
+
+The [Dataify Quickstart Templates](https://github.com/dataify-server/dataify-quickstart-templates) repository maintains the detailed navigation tables. Key entry points include:
+
+| Area | Entry point |
+|---|---|
+| Account and trial | [Dashboard](https://dashboard.dataify.com) · [Quick Start](https://dashboard.dataify.com/quick-start) |
+| Documentation | [Product Docs](https://doc.dataify.com) · [API Docs](https://doc.dataify.com/8826798m0) · [MCP Guide](https://doc.dataify.com/9142554m0) |
+| Data services | [SERP API](https://www.dataify.com/products/serp-api) · [Web Scraper API](https://www.dataify.com/products/web-scraper) · [Universal Scraping API](https://www.dataify.com/products/universal-scraping) · [Video Data API](https://www.dataify.com/products/video-scraping) |
+| Datasets | [Dataset Store](https://www.dataify.com/dataset/store) · [Text](https://www.dataify.com/products/text-dataset) · [Image](https://www.dataify.com/products/image-dataset) · [Audio & Video](https://www.dataify.com/products/audio-video-dataset) |
+| Network services | [Residential](https://www.dataify.com/products/residential) · [High Bandwidth](https://www.dataify.com/products/high-bandwidth) · [Static ISP](https://www.dataify.com/products/isp) · [Datacenter](https://www.dataify.com/products/datacenter) |
+| Solutions | [Generative AI Training](https://www.dataify.com/solutions/generative-ai-training) · [Model Evaluation](https://www.dataify.com/solutions/model-evaluation) · [Market Research](https://www.dataify.com/solutions/market-research) · [SEO & Search](https://www.dataify.com/solutions/seo-search) |
 
 ---
 
@@ -206,6 +230,8 @@ npx dataify-mcp-cli tools --token YOUR_DATAIFY_TOKEN
 - [MCP Server 中文说明](https://github.com/dataify-server/mcp/blob/main/README.zh-CN.md)
 - [CLI README](https://github.com/dataify-server/cli#readme)
 - [Skills README](https://github.com/dataify-server/skills#readme)
+- [Quickstart Templates](https://github.com/dataify-server/dataify-quickstart-templates#readme)
+- [Quickstart Templates 中文说明](https://github.com/dataify-server/dataify-quickstart-templates/blob/main/README.zh-CN.md)
 - [Plugin README](https://github.com/dataify-server/plugin#readme)
 - [Go SDK README](https://github.com/dataify-server/dataify-sdk-go#readme)
 - [Java SDK README](https://github.com/dataify-server/dataify-sdk-java#readme)
