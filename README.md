@@ -1,8 +1,15 @@
 <div align="center">
+<img width="1200" height="370" alt="image" src="https://github.com/user-attachments/assets/4144ddf5-d73a-47a5-9d8f-883e0be5039f" />
 
 # Dataify — Web Data Infrastructure for AI Agents
 
+Welcome to Dataify on GitHub!
+
+Fresh, structured web data for AI agents and every team that depends on reliable online information.
+
 Give AI agents access to supported public web data through hosted MCP, a local MCP package, a CLI, reusable agent skills, and language SDKs.
+
+Whether you're scraping websites, collecting search results, or powering AI workflows, Dataify helps you turn the live web into data you can use.
 
 [![MCP Server](https://img.shields.io/badge/MCP-Hosted_%2B_Local-blue?style=for-the-badge)](https://github.com/dataify-server/mcp)
 [![CLI](https://img.shields.io/badge/CLI-dataify--mcp--cli-green?style=for-the-badge)](https://github.com/dataify-server/cli)
@@ -18,20 +25,44 @@ Give AI agents access to supported public web data through hosted MCP, a local M
 
 ---
 
+## Why Dataify
+
+Agents need current sources, readable pages and structured results. The public web is dynamic, fragmented and often difficult to access reliably. Dataify gives your workflow one place to discover, retrieve and deliver the data it needs.
+
+Use the same foundation for a quick question, a research agent or a production pipeline. Start with the smallest interface that fits your job, then add products as the workflow grows.
+
+- **Built for agents.** MCP, Skills and SDKs keep live web data close to the tools your agent already uses.
+- **From source to context.** Search, extract, map, scrape and monitor without stitching together a separate path for every request.
+- **Clear boundaries.** Product docs and repository READMEs show the current interface, setup and supported workflows.
+
 ## What Dataify Provides
 
-- **Web Unlocker** for rendered HTML or PNG output, with proxy, header, cookie, resource-blocking, and wait options.
-- **SERP APIs** for Google, Bing, Yandex, and DuckDuckGo search products.
-- **Scraper Builder APIs** for supported e-commerce, social media, travel, jobs, business, developer, and real-estate data sources.
-- **Hosted MCP** over Streamable HTTP or SSE, including account, balance, task, and product-related tools where permitted.
-- **Local MCP** over stdio through the `@dataify/dataify-mcp` npm package.
-- **SDK task workflows** for submitting scraper jobs, checking task status, and downloading JSON, CSV, or XLSX results where supported.
-- **Datasets and network services** for AI training, evaluation, market research, and high-volume public-web data workflows.
-- **CLI, agent skills, plugin, quickstart templates, and SDKs** for different integration workflows.
+Start with the outcome you need, then choose the smallest tool that gets you there.
 
-Availability, parameters, permissions, and credit usage vary by tool and account. Use the product documentation or the relevant repository README as the source of truth.
+| I want to… | Use | What I get |
+| --- | --- | --- |
+| Connect an AI agent | [MCP](https://github.com/dataify-server/mcp) · [Skills](https://github.com/dataify-server/skills) | Tools inside your agent |
+| Search the live web | [Search API](https://www.dataify.com/en/products/search) · [SERP API](https://www.dataify.com/en/products/serp-api) | Results with source URLs |
+| Read a page or discover a site | [Extract](https://www.dataify.com/products/extract) · [Map](https://www.dataify.com/products/map) | Clean content and page links |
+| Collect structured records | [Web Scraper API](https://www.dataify.com/en/products/web-scraper) | JSON, CSV and XLSX records |
+| Unlock dynamic or protected pages | [Web Unlocker API](https://www.dataify.com/en/products/universal-scraping) | HTML or PNG from public pages |
+| Collect video, audio and captions | [Video Scraper API](https://www.dataify.com/en/products/video-scraping) | Media, metadata and subtitles |
+| Track changes over time | [Monitor API](https://www.dataify.com/products/monitor) | Scheduled checks and webhooks |
+| Build datasets for training and RAG | [Dataset Store](https://www.dataify.com/products/dataset/store) | Text, image, audio and video data |
+| Browse ready-made collection workflows | [Scraper Store](https://www.dataify.com/products/scrapers) | Prebuilt scrapers and custom collection paths |
 
----
+## Built for the work around the data.
+
+Use the same foundation for research, automation, monitoring and production pipelines.
+
+<table width="100%"><tbody>
+<tr bgcolor="#f6f8fa"><td width="50%" align="left"><strong>AI research &amp; agents</strong></td><td width="50%" align="left"><strong>Market intelligence</strong></td></tr>
+<tr><td>Give an agent live sources, page context and repeatable web actions.</td><td>Track products, prices, reviews and public signals across sites.</td></tr>
+<tr bgcolor="#f6f8fa"><td width="50%" align="left"><strong>Training &amp; RAG data</strong></td><td width="50%" align="left"><strong>Change monitoring</strong></td></tr>
+<tr><td>Collect source-linked text and structured records for retrieval pipelines.</td><td>Watch pages on a schedule and route meaningful changes to your systems.</td></tr>
+<tr bgcolor="#f6f8fa"><td width="50%" align="left"><strong>Data operations</strong></td><td width="50%" align="left"><strong>Developer workflows</strong></td></tr>
+<tr><td>Move from a one-off request to a repeatable, observable collection flow.</td><td>Use MCP, CLI or an SDK without rebuilding the same plumbing.</td></tr>
+</tbody></table>
 
 ## Repositories
 
@@ -47,8 +78,6 @@ Availability, parameters, permissions, and credit usage vary by tool and account
 | [dataify-sdk-ts](https://github.com/dataify-server/dataify-sdk-ts) | Typed TypeScript SDK for Dataify public APIs, including task status and result downloads. |
 | [dataify-sdk-python](https://github.com/dataify-server/dataify-sdk-python) | Synchronous, standard-library Python SDK for direct REST calls, task status, and result downloads. |
 | [dataify-server](https://github.com/dataify-server/dataify-server) | This public repository overview. |
-
----
 
 ## Quick Start
 
@@ -184,23 +213,6 @@ result = google_search(q="coffee", client=client)
 
 Python 3.10 or newer is required. The client also provides `query_scraper_task_status` and `download_scraper_task_result`; downloads support JSON, CSV, and XLSX. `DATAIFY_API_TOKEN` is the preferred environment variable, with `DATAIFY_TOKEN` retained for compatibility.
 
----
-
-## Product Navigation
-
-The [Dataify Quickstart Templates](https://github.com/dataify-server/dataify-quickstart-templates) repository maintains the detailed navigation tables. Key entry points include:
-
-| Area | Entry point |
-|---|---|
-| Account and trial | [Dashboard](https://dashboard.dataify.com) · [Quick Start](https://dashboard.dataify.com/quick-start) |
-| Documentation | [Product Docs](https://doc.dataify.com) · [API Docs](https://doc.dataify.com/8826798m0) · [MCP Guide](https://doc.dataify.com/9142554m0) |
-| Data services | [SERP API](https://www.dataify.com/products/serp-api) · [Web Scraper API](https://www.dataify.com/products/web-scraper) · [Universal Scraping API](https://www.dataify.com/products/universal-scraping) · [Video Data API](https://www.dataify.com/products/video-scraping) |
-| Datasets | [Dataset Store](https://www.dataify.com/dataset/store) · [Text](https://www.dataify.com/products/text-dataset) · [Image](https://www.dataify.com/products/image-dataset) · [Audio & Video](https://www.dataify.com/products/audio-video-dataset) |
-| Network services | [Residential](https://www.dataify.com/products/residential) · [High Bandwidth](https://www.dataify.com/products/high-bandwidth) · [Static ISP](https://www.dataify.com/products/isp) · [Datacenter](https://www.dataify.com/products/datacenter) |
-| Solutions | [Generative AI Training](https://www.dataify.com/solutions/generative-ai-training) · [Model Evaluation](https://www.dataify.com/solutions/model-evaluation) · [Market Research](https://www.dataify.com/solutions/market-research) · [SEO & Search](https://www.dataify.com/solutions/seo-search) |
-
----
-
 ## Tool Selection
 
 Hosted MCP and local stdio use different selection mechanisms:
@@ -221,8 +233,6 @@ The available tools within each group can change. Inspect them through your MCP 
 npx dataify-mcp-cli tools --token YOUR_DATAIFY_TOKEN
 ```
 
----
-
 ## Documentation
 
 - [Product and API documentation](https://doc.dataify.com)
@@ -240,7 +250,23 @@ npx dataify-mcp-cli tools --token YOUR_DATAIFY_TOKEN
 
 The repository runs an automated README validation on changes and every Monday. It checks that every public `dataify-server` repository is linked here, verifies the documented npm/PyPI packages and documentation endpoint, and rejects known obsolete package names and URLs.
 
----
+## Common questions
+
+### What's the best place to start?
+
+Create a Dataify API token, then choose MCP for an agent workflow or an SDK for an application.
+
+### Which tool should I use for search and extraction?
+
+Use Search or SERP APIs to find sources, then Extract, Map or Scraper API when you need page content or structured records.
+
+### Can I use Dataify with Claude Code, Codex or Cursor?
+
+Yes. Hosted MCP, Skills and the CLI are designed for compatible agent and coding workflows.
+
+### Where are availability and costs documented?
+
+Check the linked product documentation and each repository README for current availability, usage and account requirements.
 
 ## License
 
