@@ -2,6 +2,7 @@
   
 <a href="https://www.dataify.com/en" target="_blank">
 <img width="1200" height="370" alt="image" src="https://github.com/user-attachments/assets/4144ddf5-d73a-47a5-9d8f-883e0be5039f" />
+</div>
 
 # Dataify — Web Data Infrastructure for AI Agents
 
