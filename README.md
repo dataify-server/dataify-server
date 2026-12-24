@@ -4,6 +4,7 @@
 <img width="1200" height="370" alt="image" src="https://github.com/user-attachments/assets/4144ddf5-d73a-47a5-9d8f-883e0be5039f" />
 </div>
 
+<div align="center">
 # Dataify — Web Data Infrastructure for AI Agents
 
 Welcome to Dataify on GitHub!
