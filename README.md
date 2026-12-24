@@ -5,6 +5,7 @@
 </div>
 
 <div align="center">
+
 # Dataify — Web Data Infrastructure for AI Agents
 
 Welcome to Dataify on GitHub!
