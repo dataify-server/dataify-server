@@ -1,60 +1,67 @@
 <div align="center">
-  
 <a href="https://www.dataify.com/en" target="_blank">
-<img width="1200" height="370" alt="image" src="https://github.com/user-attachments/assets/4144ddf5-d73a-47a5-9d8f-883e0be5039f" />
+<img width="3600" height="1110" alt="Dataify-Banner-v2" src="https://github.com/user-attachments/assets/fff3e78f-326a-4ace-b0a0-3f0295b469e4" />
+
 </div>
 
 <div align="center">
 
-# Dataify — Web Data Infrastructure for AI Agents
+# Dataify 
 
 Welcome to Dataify on GitHub!
 
-Fresh, structured web data for AI agents and every team that depends on reliable online information.
+**AI Training Data & Real-Time Agent Data Platform.All the data you need. All in Dataify.**
 
-Give AI agents access to supported public web data through hosted MCP, a local MCP package, a CLI, reusable agent skills, and language SDKs.
+Dataify helps you scrape websites, collect search results, power AI agents with real-time web data, and train models with high-quality datasets.
 
-Whether you're scraping websites, collecting search results, or powering AI workflows, Dataify helps you turn the live web into data you can use.
-
-[![MCP Server](https://img.shields.io/badge/MCP-Hosted_%2B_Local-blue?style=for-the-badge)](https://github.com/dataify-server/mcp)
-[![CLI](https://img.shields.io/badge/CLI-dataify--mcp--cli-green?style=for-the-badge)](https://github.com/dataify-server/cli)
-[![Go SDK](https://img.shields.io/badge/SDK-Go-00ADD8?style=for-the-badge)](https://github.com/dataify-server/dataify-sdk-go)
-[![Java SDK](https://img.shields.io/badge/SDK-Java-ED8B00?style=for-the-badge)](https://github.com/dataify-server/dataify-sdk-java)
-[![TypeScript SDK](https://img.shields.io/badge/SDK-TypeScript-3178C6?style=for-the-badge)](https://github.com/dataify-server/dataify-sdk-ts)
-[![Python SDK](https://img.shields.io/badge/SDK-Python-3776AB?style=for-the-badge)](https://github.com/dataify-server/dataify-sdk-python)
-[![Quickstart](https://img.shields.io/badge/Quickstart-Templates-7B61FF?style=for-the-badge)](https://github.com/dataify-server/dataify-quickstart-templates)
-
-[Get Started](#quick-start) · [Quickstart Templates](https://github.com/dataify-server/dataify-quickstart-templates) · [Documentation](https://doc.dataify.com) · [MCP Server](https://github.com/dataify-server/mcp) · [Skills](https://github.com/dataify-server/skills)
+<p align="center">
+  <a href="https://dataify.com/en?utm_source=githubbanner"><img src="https://img.shields.io/badge/GET_STARTED-EE5C24?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTQuNSAxNi41Yy0xLjUgMS4yNi0yIDUtMiA1czMuNzQtLjUgNS0yYy43MS0uODQuNy0yLjEzLS4wOS0yLjkxYTIuMTggMi4xOCAwIDAgMC0yLjkxLS4wOXoiIC8%2BPHBhdGggZD0ibTEyIDE1LTMtM2EyMiAyMiAwIDAgMSAyLTMuOTVBMTIuODggMTIuODggMCAwIDEgMjIgMmMwIDIuNzItLjc4IDcuNS02IDExYTIyLjM1IDIyLjM1IDAgMCAxLTQgMnoiIC8%2BPHBhdGggZD0iTTkgMTJINHMuNTUtMy4wMyAyLTRjMS42Mi0xLjA4IDUgMCA1IDAiIC8%2BPHBhdGggZD0iTTEyIDE1djVzMy4wMy0uNTUgNC0yYzEuMDgtMS42MiAwLTUgMC01IiAvPjwvc3ZnPg%3D%3D" alt="Get Started" height="32"></a>
+  <a href="https://doc.dataify.com/en/9700548m0?utm_source=githubbanner"><img src="https://img.shields.io/badge/DOCUMENTATION-337DE0?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDd2MTQiIC8%2BPHBhdGggZD0iTTMgMThhMSAxIDAgMCAxLTEtMVY0YTEgMSAwIDAgMSAxLTFoNWE0IDQgMCAwIDEgNCA0IDQgNCAwIDAgMSA0LTRoNWExIDEgMCAwIDEgMSAxdjEzYTEgMSAwIDAgMS0xIDFoLTZhMyAzIDAgMCAwLTMgMyAzIDMgMCAwIDAtMy0zeiIgLz48L3N2Zz4%3D" alt="Documentation" height="32"></a>
+  <a href="https://dashboard.dataify.com/en/login?utm_source=githubbanner"><img src="https://img.shields.io/badge/DASHBOARD-199447?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3Qgd2lkdGg9IjciIGhlaWdodD0iOSIgeD0iMyIgeT0iMyIgcng9IjEiIC8%2BPHJlY3Qgd2lkdGg9IjciIGhlaWdodD0iNSIgeD0iMTQiIHk9IjMiIHJ4PSIxIiAvPjxyZWN0IHdpZHRoPSI3IiBoZWlnaHQ9IjkiIHg9IjE0IiB5PSIxMiIgcng9IjEiIC8%2BPHJlY3Qgd2lkdGg9IjciIGhlaWdodD0iNSIgeD0iMyIgeT0iMTYiIHJ4PSIxIiAvPjwvc3ZnPg%3D%3D" alt="Dashboard" height="32"></a>
+  <a href="https://github.com/dataify-server/mcp"><img src="https://img.shields.io/badge/MCP-6154D8?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDIydi01IiAvPjxwYXRoIGQ9Ik05IDhWMiIgLz48cGF0aCBkPSJNMTUgOFYyIiAvPjxwYXRoIGQ9Ik0xOCA4djVhNCA0IDAgMCAxLTQgNGgtNGE0IDQgMCAwIDEtNC00VjhaIiAvPjwvc3ZnPg%3D%3D" alt="MCP" height="32"></a>
+  <a href="https://github.com/dataify-server/cli"><img src="https://img.shields.io/badge/CLI-D93332?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBvbHlsaW5lIHBvaW50cz0iNCAxNyAxMCAxMSA0IDUiIC8%2BPGxpbmUgeDE9IjEyIiB4Mj0iMjAiIHkxPSIxOSIgeTI9IjE5IiAvPjwvc3ZnPg%3D%3D" alt="CLI" height="32"></a>
+</p>
 
 </div>
 
 ---
 
-## Why Dataify
+## About Dataify
 
-Agents need current sources, readable pages and structured results. The public web is dynamic, fragmented and often difficult to access reliably. Dataify gives your workflow one place to discover, retrieve and deliver the data it needs.
+Dataify gives teams and AI agents real-time access to public web data. We also provide ready-made and custom datasets for AI training and a wide range of business applications.
 
-Use the same foundation for a quick question, a research agent or a production pipeline. Start with the smallest interface that fits your job, then add products as the workflow grows.
+<div align="center">
+  
+**[Scraper Store](https://www.dataify.com/en/products/scrapers/store?utm_source=githubcontent)** · **[Dataset Store](https://www.dataify.com/en/products/dataset/store?utm_source=githubcontent)** · **[Custom Data Services](https://www.dataify.com/en/custom-service?utm_source=githubcontent)**
 
-- **Built for agents.** MCP, Skills and SDKs keep live web data close to the tools your agent already uses.
-- **From source to context.** Search, extract, map, scrape and monitor without stitching together a separate path for every request.
-- **Clear boundaries.** Product docs and repository READMEs show the current interface, setup and supported workflows.
+</div>
 
-## What Dataify Provides
+### AI Web API
 
-Start with the outcome you need, then choose the smallest tool that gets you there.
+- **Web API** · Search API, Extract API, Map API
+- **Web Scraping & Access** · SERP API, Web Scraper API, Monitor API, Web Unlocker API
+- **Video Data** · Video Search, Video Scraper
+- **Agent Integration** · Dataify MCP, Dataify Skills
 
-| I want to… | Use | What I get |
-| --- | --- | --- |
-| Connect an AI agent | [MCP](https://github.com/dataify-server/mcp) · [Skills](https://github.com/dataify-server/skills) | Tools inside your agent |
-| Search the live web | [Search API](https://www.dataify.com/en/products/search) · [SERP API](https://www.dataify.com/en/products/serp-api) | Results with source URLs |
-| Read a page or discover a site | [Extract](https://www.dataify.com/products/extract) · [Map](https://www.dataify.com/products/map) | Clean content and page links |
-| Collect structured records | [Web Scraper API](https://www.dataify.com/en/products/web-scraper) | JSON, CSV and XLSX records |
-| Unlock dynamic or protected pages | [Web Unlocker API](https://www.dataify.com/en/products/universal-scraping) | HTML or PNG from public pages |
-| Collect video, audio and captions | [Video Scraper API](https://www.dataify.com/en/products/video-scraping) | Media, metadata and subtitles |
-| Track changes over time | [Monitor API](https://www.dataify.com/products/monitor) | Scheduled checks and webhooks |
-| Build datasets for training and RAG | [Dataset Store](https://www.dataify.com/products/dataset/store) | Text, image, audio and video data |
-| Browse ready-made collection workflows | [Scraper Store](https://www.dataify.com/products/scrapers) | Prebuilt scrapers and custom collection paths |
+### AI Training Data
+
+- **Multimodal Data** · Audio & Video, Images, Text
+- **Model Training** · Pretraining & Domain-Specific Corpora, Supervised Fine-Tuning (SFT), Preference & Process Supervision
+- **Industries** · E-commerce, Social Media
+- **Platforms** · LinkedIn, YouTube, Facebook, Zillow, Amazon, TikTok, Instagram
+
+You can use our APIs directly, connect your agent through **Dataify MCP**, or start with a dataset.
+
+| Your data needs | How Dataify helps |
+|---|---|
+| *“My agent needs relevant results and the text behind each link.”* | **[Search API](https://www.dataify.com/en/products/search?utm_source=githubcontent)** deduplicates and reranks search results, with optional full-text extraction in a single request. |
+| *“I need raw search results at scale.”* | **[SERP API](https://www.dataify.com/en/products/serp-api?utm_source=githubcontent)** returns original search results in bulk, without deduplication or reranking. |
+| *“I want to know when a competitor changes a price.”* | **[Monitor API](https://www.dataify.com/en/products/monitor?utm_source=githubcontent)** tracks webpage changes on a schedule and sends webhook alerts. |
+| *“I need prices and reviews from multiple stores.”* | **[Web Scraper API](https://www.dataify.com/en/products/web-scraper?utm_source=githubcontent)** delivers structured records in JSON, CSV, or XLSX. |
+| *“I want to turn a website into a knowledge base.”* | **[Map API](https://www.dataify.com/en/products/map?utm_source=githubcontent)** discovers pages. **[Extract API](https://www.dataify.com/en/products/extract?utm_source=githubcontent)** converts their content into clean Markdown. |
+| *“I already have a parser. I just need the rendered page.”* | **[Web Unlocker API](https://www.dataify.com/en/products/universal-scraping?utm_source=githubcontent)** returns HTML or a PNG screenshot. |
+| *“I need video clips of a specific action.”* | **[Video Search](https://www.dataify.com/en/products/video-search?utm_source=githubcontent)** finds matching clips. **[Video Scraper API](https://www.dataify.com/en/products/video-scraping?utm_source=githubcontent)** retrieves videos, captions, and metadata. |
+| *“I need data to train and evaluate a model.”* | **[AI Training Datasets](https://www.dataify.com/en/products/dataset?utm_source=githubcontent)** spanning text, images, audio, and video, with custom collection and labeling options. |
 
 ## Built for the work around the data.
 
@@ -68,21 +75,6 @@ Use the same foundation for research, automation, monitoring and production pipe
 <tr bgcolor="#f6f8fa"><td width="50%" align="left"><strong>Data operations</strong></td><td width="50%" align="left"><strong>Developer workflows</strong></td></tr>
 <tr><td>Move from a one-off request to a repeatable, observable collection flow.</td><td>Use MCP, CLI or an SDK without rebuilding the same plumbing.</td></tr>
 </tbody></table>
-
-## Repositories
-
-| Repository | Purpose |
-|---|---|
-| [mcp](https://github.com/dataify-server/mcp) | Hosted MCP connection guidance and a local npm stdio MCP package for Dataify tools. |
-| [cli](https://github.com/dataify-server/cli) | Cross-platform CLI for listing, inspecting, and calling tools exposed by the hosted Dataify MCP service. |
-| [skills](https://github.com/dataify-server/skills) | Reusable skills and scripts for routing, searching, scraping, asynchronous tasks, and business intelligence workflows. |
-| [dataify-quickstart-templates](https://github.com/dataify-server/dataify-quickstart-templates) | Unified navigation for Dataify products, documentation, SDKs, CLI, MCP, datasets, network services, and solutions. |
-| [plugin](https://github.com/dataify-server/plugin) | OpenClaw/ClawHub bundle plugin that registers the remote Dataify MCP server and usage guidance. |
-| [dataify-sdk-go](https://github.com/dataify-server/dataify-sdk-go) | Go SDK for API-key-based SERP, Web Unlocker, Scraper Builder, task-status, and result-download APIs. |
-| [dataify-sdk-java](https://github.com/dataify-server/dataify-sdk-java) | Java 8-compatible SDK for API-key-based SERP, Web Unlocker, and Scraper Builder APIs. |
-| [dataify-sdk-ts](https://github.com/dataify-server/dataify-sdk-ts) | Typed TypeScript SDK for Dataify public APIs, including task status and result downloads. |
-| [dataify-sdk-python](https://github.com/dataify-server/dataify-sdk-python) | Synchronous, standard-library Python SDK for direct REST calls, task status, and result downloads. |
-| [dataify-server](https://github.com/dataify-server/dataify-server) | This public repository overview. |
 
 ## Quick Start
 
@@ -238,6 +230,7 @@ The available tools within each group can change. Inspect them through your MCP 
 npx dataify-mcp-cli tools --token YOUR_DATAIFY_TOKEN
 ```
 
+
 ## Documentation
 
 - [Product and API documentation](https://doc.dataify.com)
@@ -272,6 +265,21 @@ Yes. Hosted MCP, Skills and the CLI are designed for compatible agent and coding
 ### Where are availability and costs documented?
 
 Check the linked product documentation and each repository README for current availability, usage and account requirements.
+
+## Repositories
+
+| Repository | Purpose |
+|---|---|
+| [mcp](https://github.com/dataify-server/mcp) | Hosted MCP connection guidance and a local npm stdio MCP package for Dataify tools. |
+| [cli](https://github.com/dataify-server/cli) | Cross-platform CLI for listing, inspecting, and calling tools exposed by the hosted Dataify MCP service. |
+| [skills](https://github.com/dataify-server/skills) | Reusable skills and scripts for routing, searching, scraping, asynchronous tasks, and business intelligence workflows. |
+| [dataify-quickstart-templates](https://github.com/dataify-server/dataify-quickstart-templates) | Unified navigation for Dataify products, documentation, SDKs, CLI, MCP, datasets, network services, and solutions. |
+| [plugin](https://github.com/dataify-server/plugin) | OpenClaw/ClawHub bundle plugin that registers the remote Dataify MCP server and usage guidance. |
+| [dataify-sdk-go](https://github.com/dataify-server/dataify-sdk-go) | Go SDK for API-key-based SERP, Web Unlocker, Scraper Builder, task-status, and result-download APIs. |
+| [dataify-sdk-java](https://github.com/dataify-server/dataify-sdk-java) | Java 8-compatible SDK for API-key-based SERP, Web Unlocker, and Scraper Builder APIs. |
+| [dataify-sdk-ts](https://github.com/dataify-server/dataify-sdk-ts) | Typed TypeScript SDK for Dataify public APIs, including task status and result downloads. |
+| [dataify-sdk-python](https://github.com/dataify-server/dataify-sdk-python) | Synchronous, standard-library Python SDK for direct REST calls, task status, and result downloads. |
+| [dataify-server](https://github.com/dataify-server/dataify-server) | This public repository overview. |
 
 ## License
 
