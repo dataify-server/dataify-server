@@ -30,11 +30,9 @@ Dataify helps you scrape websites, collect search results, power AI agents with 
 
 Dataify gives teams and AI agents real-time access to public web data. We also provide ready-made and custom datasets for AI training and a wide range of business applications.
 
-<div align="center">
   
 **[Scraper Store](https://www.dataify.com/en/products/scrapers/store?utm_source=githubcontent)** · **[Dataset Store](https://www.dataify.com/en/products/dataset/store?utm_source=githubcontent)** · **[Custom Data Services](https://www.dataify.com/en/custom-service?utm_source=githubcontent)**
 
-</div>
 
 ### AI Web API
 
